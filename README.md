@@ -1,5 +1,14 @@
 # Implementation-of-Q-Learning-Control-Algorithm-using-Gymnasium
 
+
+
+Name: Pugazh sozhan.A
+
+R.no:212224240121
+
+
+
+
 ## Aim
 
 To implement the **Q-Learning control algorithm** using the Gymnasium `FrozenLake-v1` environment and learn an optimal action-value function that enables the agent to select suitable actions for reaching the goal state while avoiding holes.
