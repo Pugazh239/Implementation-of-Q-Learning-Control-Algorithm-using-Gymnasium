@@ -179,7 +179,7 @@ moving_average = np.convolve(
 
 
 
-```text
+
 Final Q-table:
 
 <img width="403" height="830" alt="Screenshot 2026-12-01 110159" src="https://github.com/user-attachments/assets/a5bb5b75-1a92-4a3b-a97d-ad2656caa0db" />
@@ -213,7 +213,7 @@ Average reward over last 1000 episodes:
 <img width="592" height="388" alt="Screenshot 2026-12-01 110029" src="https://github.com/user-attachments/assets/390aa379-2c3f-4507-963a-42a4799ce5de" />
 
 
-```
+
 
 ---
 
